@@ -1,0 +1,6 @@
+{
+  "name": "תעודת נטפרי",
+  "description": "התקנה, הורדה ובדיקה של תעודות האבטחה של נטפרי למכשירי אנדרואיד גם ללא הרשאות רוט",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
